@@ -72,8 +72,6 @@ scripts/        Şarkı verisini toplayan, ölçen ve Supabase'e yükleyen betik
    npx expo start
    ```
 
-Uygulama mikrofon kullandığı için Expo Go ile değil, development build ile çalışıyor. Şu an yalnızca Android'de denendi.
-
 ## Geliştiren
 
 Defne Günce Taşdemir · Afyon Kocatepe Üniversitesi, Bilgisayar Mühendisliği
